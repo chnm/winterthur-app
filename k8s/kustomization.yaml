@@ -92,5 +92,5 @@ replacements:
 images:
 - name: app
   newName: oci.rrchnm.internal/rrchnm/winterthur-django
-- digest: sha256:cb307a85c7486c19c055e3e7d0d48f66af594e30ec75844f90ba086c57b3e41a
+- digest: sha256:bd0e0a4c9092441021acdad4be386f51a6e7254fc24d3dfdad95815c2f60b121
   name: oci.rrchnm.internal/rrchnm/winterthur-django

@@ -10,7 +10,7 @@ spec:
       kind: Gateway
       name: public
       namespace: platform
-      sectionName: https
+      port: 443
   hostnames:
     - www.denigmanuscript.org
   rules:
